@@ -1,0 +1,17 @@
+package com.divami.familyleague.dto.response;
+
+import com.divami.familyleague.entity.enums.RoleName;
+import lombok.Builder;
+import lombok.Getter;
+
+import java.time.LocalDateTime;
+
+@Getter
+@Builder
+public class RoleResponse {
+
+    private Long id;
+    private RoleName name;
+    private String description;
+    private LocalDateTime createdAt;
+}
